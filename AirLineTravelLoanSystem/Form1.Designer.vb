@@ -27,13 +27,15 @@ Partial Class Form1
         Label1 = New Label()
         txtPassword = New TextBox()
         Label2 = New Label()
-        Button1 = New Button()
+        btnClose = New Button()
+        chkShowpassword = New CheckBox()
         SuspendLayout()
         ' 
         ' txtUsername
         ' 
         txtUsername.Location = New Point(88, 57)
         txtUsername.Name = "txtUsername"
+        txtUsername.PlaceholderText = "Enter Your Username"
         txtUsername.Size = New Size(182, 23)
         txtUsername.TabIndex = 0
         ' 
@@ -59,6 +61,7 @@ Partial Class Form1
         ' 
         txtPassword.Location = New Point(88, 113)
         txtPassword.Name = "txtPassword"
+        txtPassword.PlaceholderText = "Enter Your Password"
         txtPassword.Size = New Size(182, 23)
         txtPassword.TabIndex = 0
         txtPassword.UseSystemPasswordChar = True
@@ -72,27 +75,40 @@ Partial Class Form1
         Label2.TabIndex = 2
         Label2.Text = "Password:"
         ' 
-        ' Button1
+        ' btnClose
         ' 
-        Button1.Location = New Point(195, 176)
-        Button1.Name = "Button1"
-        Button1.Size = New Size(75, 23)
-        Button1.TabIndex = 3
-        Button1.Text = "Close"
-        Button1.UseVisualStyleBackColor = True
+        btnClose.Location = New Point(172, 176)
+        btnClose.Name = "btnClose"
+        btnClose.Size = New Size(75, 23)
+        btnClose.TabIndex = 3
+        btnClose.Text = "Close"
+        btnClose.UseVisualStyleBackColor = True
+        ' 
+        ' chkShowpassword
+        ' 
+        chkShowpassword.AutoSize = True
+        chkShowpassword.Location = New Point(111, 151)
+        chkShowpassword.Name = "chkShowpassword"
+        chkShowpassword.Size = New Size(136, 19)
+        chkShowpassword.TabIndex = 4
+        chkShowpassword.Text = "Show/hide Password"
+        chkShowpassword.UseVisualStyleBackColor = True
         ' 
         ' Form1
         ' 
+        AcceptButton = btnLogin
         AutoScaleDimensions = New SizeF(7F, 15F)
         AutoScaleMode = AutoScaleMode.Font
         ClientSize = New Size(358, 246)
-        Controls.Add(Button1)
+        Controls.Add(chkShowpassword)
+        Controls.Add(btnClose)
         Controls.Add(Label2)
         Controls.Add(Label1)
         Controls.Add(btnLogin)
         Controls.Add(txtPassword)
         Controls.Add(txtUsername)
         Name = "Form1"
+        StartPosition = FormStartPosition.CenterScreen
         Text = "LoginForm"
         ResumeLayout(False)
         PerformLayout()
@@ -103,6 +119,7 @@ Partial Class Form1
     Friend WithEvents Label1 As Label
     Friend WithEvents txtPassword As TextBox
     Friend WithEvents Label2 As Label
-    Friend WithEvents Button1 As Button
+    Friend WithEvents btnClose As Button
+    Friend WithEvents chkShowpassword As CheckBox
 
 End Class

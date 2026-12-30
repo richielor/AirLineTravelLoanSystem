@@ -1,6 +1,6 @@
 ﻿Public Class Form1
     ' Checks the hardcoded credentials and opens the Dashboard
-    Private Sub btnLogin_Click(sender As Object, e As EventArgs) Handles btnLogin.Click, Button1.Click
+    Private Sub btnLogin_Click(sender As Object, e As EventArgs) Handles btnLogin.Click
         If txtUsername.Text = "Admin" AndAlso txtPassword.Text = "admin123." Then
             Hide()
 
@@ -21,7 +21,11 @@
         End If
     End Sub
 
-    Private Sub Button1_Click(sender As Object, e As EventArgs) Handles Button1.Click
+    Private Sub btnClose_Click(sender As Object, e As EventArgs) Handles btnClose.Click
         Me.Close()
+    End Sub
+
+    Private Sub chkShowpassword_CheckedChanged(sender As Object, e As EventArgs) Handles chkShowpassword.CheckedChanged
+        txtPassword.UseSystemPasswordChar = Not chkShowpassword.Checked
     End Sub
 End Class
