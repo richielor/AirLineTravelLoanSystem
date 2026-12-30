@@ -29,11 +29,12 @@ Partial Class Form1
         Label2 = New Label()
         btnClose = New Button()
         chkShowpassword = New CheckBox()
+        Label3 = New Label()
         SuspendLayout()
         ' 
         ' txtUsername
         ' 
-        txtUsername.Location = New Point(88, 57)
+        txtUsername.Location = New Point(90, 57)
         txtUsername.Name = "txtUsername"
         txtUsername.PlaceholderText = "Enter Your Username"
         txtUsername.Size = New Size(182, 23)
@@ -59,7 +60,7 @@ Partial Class Form1
         ' 
         ' txtPassword
         ' 
-        txtPassword.Location = New Point(88, 113)
+        txtPassword.Location = New Point(90, 113)
         txtPassword.Name = "txtPassword"
         txtPassword.PlaceholderText = "Enter Your Password"
         txtPassword.Size = New Size(182, 23)
@@ -94,12 +95,23 @@ Partial Class Form1
         chkShowpassword.Text = "Show/hide Password"
         chkShowpassword.UseVisualStyleBackColor = True
         ' 
+        ' Label3
+        ' 
+        Label3.AutoSize = True
+        Label3.Font = New Font("Snap ITC", 15.75F, FontStyle.Italic, GraphicsUnit.Point, CByte(0))
+        Label3.Location = New Point(121, 18)
+        Label3.Name = "Label3"
+        Label3.Size = New Size(95, 27)
+        Label3.TabIndex = 5
+        Label3.Text = "LOGIN"
+        ' 
         ' Form1
         ' 
         AcceptButton = btnLogin
         AutoScaleDimensions = New SizeF(7F, 15F)
         AutoScaleMode = AutoScaleMode.Font
-        ClientSize = New Size(358, 246)
+        ClientSize = New Size(411, 294)
+        Controls.Add(Label3)
         Controls.Add(chkShowpassword)
         Controls.Add(btnClose)
         Controls.Add(Label2)
@@ -121,5 +133,6 @@ Partial Class Form1
     Friend WithEvents Label2 As Label
     Friend WithEvents btnClose As Button
     Friend WithEvents chkShowpassword As CheckBox
+    Friend WithEvents Label3 As Label
 
 End Class
