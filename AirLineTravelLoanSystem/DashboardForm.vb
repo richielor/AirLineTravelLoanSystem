@@ -10,4 +10,10 @@ Public Class DashboardForm
             billing.ShowDialog()
         End Using
     End Sub
+
+    Private Sub btnLoan_Click(sender As Object, e As EventArgs) Handles btnLoan.Click
+        Using loan As New LoanForm()
+            loan.ShowDialog()
+        End Using
+    End Sub
 End Class
